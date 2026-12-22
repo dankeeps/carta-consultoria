@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consultoria individual gratuita para o seu negócio</title>
+<meta name="description" content="Uma hora de consultoria individual, olhando para o seu negócio, para te ajudar a escalar ainda mais rápido.">
+<style>
+  :root { --tinta:#161616; --suave:#5c5c5c; --verde:#0b7a3e; --verde-escuro:#086232; --marca:#ffec8a; --erro:#b3201b; }
+  * { box-sizing:border-box; margin:0; }
+  html { -webkit-text-size-adjust:100%; }
+  body { background:#fff; color:var(--tinta); font:400 19px/1.65 Georgia,"Times New Roman",serif; }
+  main { max-width:660px; margin:0 auto; padding:56px 22px 72px; }
+  h1,h2,.sub,.botao,label,input,.nota,.erro { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  h1 { font-size:clamp(32px,7vw,48px); line-height:1.1; letter-spacing:-.025em; font-weight:800; text-wrap:balance; }
+  .sub { margin-top:20px; font-size:20px; line-height:1.5; color:var(--suave); }
+  .botao { display:block; width:100%; border:0; border-radius:8px; padding:18px 20px; background:var(--verde); color:#fff; font-size:19px; line-height:1.25; font-weight:700; text-align:center; text-decoration:none; cursor:pointer; }
+  .botao:hover { background:var(--verde-escuro); }
+  .botao:focus-visible, input:focus-visible { outline:3px solid #161616; outline-offset:2px; }
+  .carta { margin-top:44px; padding-top:40px; border-top:1px solid #ddd; }
+  .carta p + p { margin-top:22px; }
+  h2 { margin:44px 0 16px; font-size:26px; line-height:1.2; letter-spacing:-.015em; text-wrap:balance; }
+  mark { background:var(--marca); color:inherit; padding:0 .12em; }
+  #participar { margin-top:48px; padding:28px 24px; border:2px solid var(--tinta); border-radius:12px; }
+  #participar h2 { margin:0 0 8px; }
+  #participar .nota { margin-bottom:22px; }
+  label { display:block; margin-bottom:8px; font-size:16px; font-weight:600; }
+  input { width:100%; padding:16px; border:1.5px solid #767676; border-radius:8px; background:#fff; color:var(--tinta); font-size:20px; }
+  input[aria-invalid=true] { border-color:var(--erro); }
+  .erro { min-height:24px; margin:6px 0 10px; font-size:15px; line-height:24px; color:var(--erro); }
+  .nota { font-size:16px; line-height:1.5; color:var(--suave); }
+  #aguarde:focus { outline:none; }
+  #aguarde .nota { margin-bottom:0; }
+  [hidden] { display:none !important; }
+  @media (max-width:480px) { body { font-size:18px; } main { padding-top:36px; } .sub { font-size:18px; } #participar { padding:24px 18px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Receba uma consultoria individual, olhando para o seu negócio, para escalar ainda mais rápido</h1>
+    <p class="sub">É uma hora comigo, pela qual eu normalmente cobro R$&nbsp;3.000.</p>
+  </header>
+
+  <article class="carta">
+    <p>Não, esta não é uma carta para te vender mais um produto.</p>
+    <p>Na verdade, eu estou aqui para <mark><strong>te dar R$&nbsp;3.000.</strong></mark></p>
+    <p>Eu sei que você é do digital, então vou ser bem direto ao ponto.</p>
+    <p>Eu tenho uma consultoria de uma hora onde eu analiso o seu negócio e te ajudo a tomar decisões. Normalmente, eu cobro R$&nbsp;3.000 por ela.</p>
+    <p>Só que eu quero te dar essa consultoria de graça, caso você tenha o perfil que eu estou buscando para acompanhar de perto.</p>
+
+    <h2>Já adianto: não é para todo mundo</h2>
+    <p>Eu quero pessoas que já têm resultado, que realmente querem o meu acompanhamento e que eu sei que consigo ajudar.</p>
+    <p><strong>Não estou buscando iniciantes.</strong></p>
+
+    <h2>O que eu ganho com isso</h2>
+    <p>A minha ideia aqui é bem transparente: nessa call, eu te ajudo de verdade. E, se fizer sentido tanto para mim quanto para você, no final eu te faço uma proposta para avançar no meu grupo de implementação e escala.</p>
+    <p>É lá que eu vou estar do seu lado, ajudando a tomar decisões e, principalmente, a <strong>implementar IA dentro do seu negócio</strong>: para copy, para tráfego, para absolutamente tudo.</p>
+    <p>Mas, em vez de ficar só falando disso em uma carta, eu prefiro te mostrar na prática, nessa call gratuita de uma hora.</p>
+
+    <h2>Como participar</h2>
+    <p>É bem rápido. Você coloca o seu número aqui embaixo e meu time te chama no WhatsApp com algumas perguntas simples, sem enrolação.</p>
+    <p>Eu quero saber se você já tem um negócio, o que você está fazendo neste exato momento e se está disposto a dar o próximo passo.</p>
+    <p>Se o seu perfil se encaixar, eu mesmo vou criar um grupo com você, e com os seus sócios, se você tiver. Ali a gente marca o dia da nossa reunião para montar <strong>um plano de escala.</strong></p>
+    <p>Então é isso: coloque o seu número e meu time vai te chamar para bater esse papo rápido.</p>
+    <p>Se fizer sentido para os dois lados, <mark><strong>a consultoria de R$&nbsp;3.000 é sua.</strong></mark></p>
+    <!-- ASSINATURA: quando tiver o nome do expert, use <p><strong>Nome</strong></p> aqui -->
+  </article>
+
+  <section id="participar">
+    <form id="form" novalidate>
+      <h2>Coloque o seu WhatsApp</h2>
+      <p class="nota">Meu time te chama por lá para o papo rápido.</p>
+      <label for="whatsapp">WhatsApp com DDD</label>
+      <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(11) 91234-5678" aria-describedby="erro">
+      <p class="erro" id="erro" role="alert"></p>
+      <button class="botao" type="submit">Quero minha consultoria</button>
+    </form>
+    <div id="aguarde" tabindex="-1" hidden>
+      <h2>Aguarde aí</h2>
+      <p class="nota">Meu time vai te chamar no WhatsApp <strong id="numero"></strong>.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+  const form = document.getElementById('form');
+  const campo = document.getElementById('whatsapp');
+  const erro = document.getElementById('erro');
+
+  function digitos(v) {
+    let d = v.replace(/\D/g, '');
+    if (v.trim().startsWith('+55') || (d.length > 11 && d.startsWith('55'))) d = d.slice(2);
+    return d.replace(/^0/, '').slice(0, 11);
+  }
+  function formatar(d) {
+    if (d.length <= 2) return d;
+    if (d.length <= 7) return `(${d.slice(0, 2)}) ${d.slice(2)}`;
+    return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+  }
+  function limparErro() { erro.textContent = ''; campo.removeAttribute('aria-invalid'); }
+
+  campo.addEventListener('input', () => {
+    limparErro();
+    // Só formata com o cursor no fim, para não atrapalhar correções no meio.
+    if (campo.selectionStart === campo.value.length && !/^\+\d{0,2}$/.test(campo.value)) campo.value = formatar(digitos(campo.value));
+  });
+
+  // TODO: conectar aqui o banco de dados / webhook. Hoje o número NÃO é salvo nem enviado.
+  async function salvarContato(whatsapp) {}
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = digitos(campo.value);
+    if (!/^[1-9]{2}9\d{8}$/.test(d)) {
+      erro.textContent = 'Confira o número: DDD + 9 dígitos.';
+      campo.setAttribute('aria-invalid', 'true');
+      campo.focus();
+      return;
+    }
+    await salvarContato('55' + d);
+    document.getElementById('numero').textContent = formatar(d);
+    form.hidden = true;
+    const ok = document.getElementById('aguarde');
+    ok.hidden = false;
+    ok.focus();
+  });
+</script>
+</body>
+</html>
